@@ -1,0 +1,13 @@
+PORTFÓLIO DE TI (DEMONSTRAÇÃO)
+
+Abra o arquivo index.html no navegador.
+
+index.html        textos e seções
+css/estilo.css    cores e visual (as cores ficam no começo do arquivo)
+js/projetos.js    projetos do portfólio (copie um bloco para adicionar outro)
+js/script.js      menu, filtro, animações e validação do formulário
+
+Para usar em um site real:
+1. Troque os textos e retire a faixa de demonstração e a linha "noindex" do index.html.
+2. Coloque o número de WhatsApp depois de wa.me/ no botão de contato.
+3. Ligue o formulário a um serviço de envio, no ponto indicado em js/script.js.

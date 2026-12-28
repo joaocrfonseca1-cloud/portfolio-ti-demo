@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Andrade | Suporte e manutenção em TI (demonstração)</title>
+  <meta name="description" content="Site de demonstração: portfólio fictício de um profissional de suporte e manutenção em TI.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0a1f3c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230a1f3c'/><path d='M9 17l5 5 9-12' fill='none' stroke='%237cc4f5' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="css/estilo.css">
+  <!-- Marca que o JavaScript está ativo: sem ele, todo o conteúdo continua visível -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <p class="aviso-demo">Demonstração com pessoa e projetos fictícios</p>
+
+  <!-- ===== Cabeçalho ===== -->
+  <header class="topo">
+    <div class="limite topo__linha">
+      <a class="marca" href="#inicio">Lucas Andrade</a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#portfolio">Portfólio</a>
+        <a class="menu__destaque" href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ===== Início ===== -->
+    <section id="inicio" class="inicio">
+      <div class="limite inicio__grade">
+        <div>
+          <h1>Seu computador resolvido, e você entendendo o que foi feito.</h1>
+          <p class="inicio__texto">Instalo sistemas, faço manutenção e dou suporte em informática para casas e pequenos negócios.</p>
+          <div class="acoes">
+            <a class="botao botao--claro" href="#servicos">Ver serviços</a>
+            <a class="botao botao--linha" href="#contato">Falar comigo</a>
+          </div>
+        </div>
+
+        <!-- Painel ilustrativo: o JavaScript conclui um item por vez -->
+        <div class="painel" role="img" aria-label="Ilustração de um atendimento: sistema, drivers, cópia de segurança e rede verificados.">
+          <div class="painel__topo" aria-hidden="true"><span>Notebook da recepção</span><span class="painel__estado">Pronto</span></div>
+          <ul class="painel__lista" aria-hidden="true">
+            <li><span>Cópia dos arquivos</span><b>Salva</b></li>
+            <li><span>Sistema operacional</span><b>Instalado</b></li>
+            <li><span>Drivers</span><b>Atualizados</b></li>
+            <li><span>Rede e impressora</span><b>Conectadas</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sobre mim ===== -->
+    <section id="sobre" class="secao">
+      <div class="limite duas-colunas">
+        <h2>Sobre mim</h2>
+        <div class="texto revelar">
+          <p class="texto__abertura">Comecei arrumando o computador da família e descobri que gosto mesmo é de achar a causa do problema.</p>
+          <p>Hoje curso técnico em informática e atendo pessoas e pequenos negócios. Antes de mexer em qualquer coisa, eu pergunto, testo e explico as opções. Depois, deixo anotado o que foi feito.</p>
+          <dl class="fatos">
+            <div><dt>Formação</dt><dd>Técnico em Informática, em andamento</dd></div>
+            <div><dt>Atendimento</dt><dd>Remoto ou no local</dd></div>
+            <div><dt>Foco</dt><dd>Diagnóstico e solução de problemas</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Serviços ===== -->
+    <section id="servicos" class="secao secao--cinza">
+      <div class="limite duas-colunas">
+        <div>
+          <h2>Serviços</h2>
+          <p class="apoio">O orçamento vem antes do serviço, sempre.</p>
+        </div>
+        <ul class="servicos">
+          <li class="revelar">
+            <h3>Instalação e configuração de sistemas</h3>
+            <p>Windows ou Linux instalado, atualizado e com os programas de que você precisa.</p>
+          </li>
+          <li class="revelar">
+            <h3>Manutenção básica</h3>
+            <p>Limpeza, troca de memória ou SSD e ajustes para o computador voltar a responder bem.</p>
+          </li>
+          <li class="revelar">
+            <h3>Suporte técnico</h3>
+            <p>Ajuda com erros, impressoras, internet e contas, à distância ou no local.</p>
+          </li>
+          <li class="revelar">
+            <h3>Orientação em informática</h3>
+            <p>Aulas curtas sobre cópia de segurança, senhas e os programas do seu dia a dia.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Habilidades ===== -->
+    <section id="habilidades" class="secao">
+      <div class="limite">
+        <h2>Habilidades</h2>
+        <div class="habilidades">
+          <div class="revelar">
+            <h3>Informática</h3>
+            <ul><li>Windows e Linux</li><li>Montagem e troca de peças</li><li>Cópia e recuperação de arquivos</li><li>Pacote Office e Google</li></ul>
+          </div>
+          <div class="revelar">
+            <h3>Redes</h3>
+            <ul><li>Configuração de roteador e Wi-Fi</li><li>Cabeamento básico</li><li>Compartilhamento de impressoras</li><li>Diagnóstico de conexão</li></ul>
+          </div>
+          <div class="revelar">
+            <h3>Programação básica</h3>
+            <ul><li>HTML, CSS e JavaScript</li><li>Lógica com Python</li><li>Scripts simples de manutenção</li><li>Git</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Portfólio: os itens ficam em js/projetos.js ===== -->
+    <section id="portfolio" class="secao secao--cinza">
+      <div class="limite">
+        <h2>Portfólio</h2>
+        <div class="filtros" role="group" aria-label="Filtrar projetos">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-filtro="pratico" aria-pressed="false">Práticos</button>
+          <button type="button" data-filtro="academico" aria-pressed="false">Acadêmicos</button>
+        </div>
+        <p class="so-leitor" id="filtro-aviso" role="status"></p>
+        <div class="projetos" id="lista-projetos"></div>
+        <noscript><p>Ative o JavaScript para ver os projetos.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ===== Contato ===== -->
+    <section id="contato" class="secao contato">
+      <div class="limite contato__grade">
+        <div>
+          <h2>Conte o que está acontecendo</h2>
+          <p>Descreva o problema do seu jeito. Se souber, diga o modelo do computador e quando começou.</p>
+          <!-- Em um site real, coloque o número depois de wa.me/ -->
+          <a class="botao botao--claro" href="https://wa.me/?text=Ol%C3%A1%2C%20Lucas!%20Preciso%20de%20ajuda%20com%20meu%20computador." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <p class="contato__redes">Em um site real, os links do LinkedIn e do GitHub ficam aqui.</p>
+        </div>
+
+        <form id="formulario" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
+            <p class="erro" id="erro-nome"></p>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="erro-email">
+            <p class="erro" id="erro-email"></p>
+          </div>
+          <div class="campo">
+            <label for="servico">Do que você precisa?</label>
+            <select id="servico" name="servico" required aria-describedby="erro-servico">
+              <option value="">Escolha uma opção</option>
+              <option>Instalação de sistema</option>
+              <option>Manutenção</option>
+              <option>Suporte técnico</option>
+              <option>Orientação em informática</option>
+            </select>
+            <p class="erro" id="erro-servico"></p>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required minlength="10" aria-describedby="erro-mensagem"></textarea>
+            <p class="erro" id="erro-mensagem"></p>
+          </div>
+          <button class="botao botao--escuro" type="submit">Enviar mensagem</button>
+          <p class="retorno" id="retorno" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="limite rodape__linha">
+      <p>Demonstração criada por João. Pessoa e projetos fictícios.</p>
+      <a href="#inicio">Voltar ao início</a>
+    </div>
+  </footer>
+
+  <script src="js/projetos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
